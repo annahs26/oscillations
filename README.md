@@ -4,3 +4,4 @@ Here, $\theta$ denotes the mixing angle which is the angle between the flavor ba
 The first sine term sets the amplitude, as it is only dependent on the mixing angle.
 The second sine term sets where the peaks occur and is dependent on the distance $L$ and energy $E$. Distance and energy determine how much the phase shift changes.
 DUNE is currently working on three-flavor neutrino oscillation. Specifically, the experiment aims to establish the constant $\delta_CP$: an angle ranging from 0 to 360 deg (attached to an imaginary phase) in the PMNS matrix.
+THIS IS A TEST 
